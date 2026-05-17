@@ -1,0 +1,4 @@
+2026-05-06 04:26:30 | FAIL | user=user | md5=202cb962ac59075b964b07152d234b70 | ip=::1 | ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 | sid=re62990pth6oscii7f6iauf05j
+2026-05-06 19:43:34 | FAIL | user=admin | md5=202cb962ac59075b964b07152d234b70 | ip=::1 | ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 | sid=v8ftdtmk8g3us3vmg2955jf5f7
+2026-05-07 04:29:09 | FAIL | user=admin | md5=db6fdcc74dde3a7d43ccb6b29beec780 | ip=::1 | ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 | sid=8s4ae26pulbl23c1q4hhug9kk8
+2026-05-07 08:52:46 | FAIL | user=user | md5=6ad14ba9986e3615423dfca256d04e3f | ip=::1 | ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 | sid=t86jffsg0ite1ein7kmqsaarr0

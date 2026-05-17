@@ -1,0 +1,551 @@
+/* =======================================
+   IRFAN PORTFOLIO PREMIUM FINAL CSS
+======================================= */
+
+body {
+  background: #020617;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: hidden;
+}
+
+/* ================= HEADER / CAROUSEL ================= */
+.hero {
+  height: 430px;
+  background:
+    linear-gradient(rgba(2, 6, 23, 0.75), rgba(2, 6, 23, 0.75)),
+    url("../img/header.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.carousel-img {
+  height: 550px;
+  object-fit: cover;
+}
+
+#headerCarousel {
+  position: relative;
+  z-index: 1;
+}
+
+.carousel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(2, 6, 23, 0.9),
+    rgba(2, 6, 23, 0.4)
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.carousel-caption {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.carousel-caption a,
+.carousel-caption button {
+  pointer-events: auto;
+}
+
+.hero-text-box {
+  z-index: 10;
+  max-width: 800px;
+  padding-left: 5%;
+}
+
+/* ================= MENU / NAVBAR ================= */
+.menu-sticky-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: 99999;
+}
+
+.premium-nav {
+  position: relative;
+  z-index: 99999;
+  background: rgba(24, 24, 27, 0.96) !important;
+  backdrop-filter: blur(14px);
+}
+
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+
+.nav-link {
+  font-size: 18px;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  z-index: 100000 !important;
+  position: absolute !important;
+}
+
+/* ================= MAIN LAYOUT ================= */
+.main-content-wrapper {
+  height: 100%;
+}
+
+.col-lg-3,
+.col-lg-4 {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar-wrapper {
+  /* make sidebar stick while scrolling but size to content (no forced full-height)
+     keeps a max-height and enables internal scroll only when needed */
+  width: 240px;
+  position: sticky;
+  top: 85px; /* sits below navbar */
+  align-self: flex-start;
+  max-height: calc(100vh - 100px);
+  overflow: auto; /* internal scroll if content exceeds max-height */
+}
+
+.profile-box {
+  margin-top: 10px;
+}
+
+.mini-box {
+  background: #10233d;
+  padding: 16px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  height: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.profile-pic {
+  width: 56px !important;
+  height: 56px !important;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+}
+
+.sidebar-link {
+  transition: all 0.3s ease;
+}
+
+.sidebar-link:hover {
+  background: rgba(59, 130, 246, 0.12) !important;
+  color: #60a5fa !important;
+  transform: translateX(8px);
+}
+
+.icon-box-sidebar {
+  width: 36px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Compact list items inside sidebar */
+.sidebar-wrapper .list-group .list-group-item {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+/* Reduce bottom social area padding */
+.sidebar-wrapper .mt-auto {
+  padding: 12px;
+}
+
+.btn-side-glow {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #94a3b8;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-side-glow:hover {
+  background: #2563eb;
+  color: white;
+  box-shadow: 0 0 15px rgba(37, 99, 235, 0.5);
+  transform: translateY(-4px);
+}
+
+/* ================= SOCIAL ICON GENERIC ================= */
+.social-icons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons a {
+  font-size: 1.7rem;
+  color: #94a3b8;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  transform: translateY(-8px);
+}
+
+.social-icons a:nth-child(1):hover {
+  color: #e1306c;
+}
+.social-icons a:nth-child(2):hover {
+  color: #25d366;
+}
+.social-icons a:nth-child(3):hover {
+  color: #ffffff;
+}
+
+/* ================= CONTACT BOX ================= */
+.contact-box {
+  background: #10233d;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: 0.3s;
+}
+
+.contact-box:hover {
+  transform: translateY(-6px);
+}
+
+.contact-card {
+  background: #0b1b31;
+  border-radius: 20px;
+  padding: 35px 20px;
+  transition: 0.3s;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ================= STUDIES ================= */
+.study-card {
+  padding: 10px;
+  font-size: 0.9rem;
+}
+
+.study-card img {
+  height: 100px;
+  object-fit: cover;
+}
+
+.hover-study {
+  transition: 0.3s;
+}
+
+.hover-study:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= TIMELINE ================= */
+.timeline-container {
+  padding-left: 5px;
+}
+
+.timeline-line {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: #fff;
+  border: 2px solid #007bff;
+  border-radius: 50%;
+}
+
+.dot.active {
+  background-color: #007bff;
+}
+
+.line {
+  width: 2px;
+  background-color: #e9ecef;
+  flex-grow: 1;
+  min-height: 40px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: #0f172a;
+  color: #ccc;
+  padding: 18px;
+  text-align: center;
+  font-size: 15px;
+}
+
+/* ================= RESPONSIVE MOBILE ================= */
+@media (max-width: 991px) {
+  .carousel-img {
+    height: 300px;
+  }
+
+  .hero-text-box {
+    padding-left: 0;
+    text-align: center !important;
+    margin: auto;
+  }
+
+  .carousel-caption h1 {
+    font-size: 1.7rem !important;
+  }
+
+  .carousel-caption p {
+    font-size: 0.8rem !important;
+    max-width: 100% !important;
+  }
+
+  .carousel-caption .btn {
+    padding: 10px 20px !important;
+    font-size: 0.8rem;
+  }
+
+  .navbar-nav {
+    padding-top: 15px;
+    text-align: center;
+  }
+
+  .nav-link {
+    padding: 12px 0 !important;
+    margin-right: 0;
+  }
+
+  .sidebar-wrapper {
+    margin-bottom: 20px;
+    width: 100% !important;
+    position: relative !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+
+  .contact-card {
+    margin-bottom: 20px;
+  }
+  .navbar {
+    z-index: 1050 !important;
+  }
+  .dropdown-menu {
+    z-index: 1060 !important;
+  }
+}
+
+/* ================= CONTENT HEIGHT / TRUNCATION FIXES ================ */
+/* Keep product cards uniform height and truncate long descriptions */
+.study-card-dark {
+  /* ensure cards align height-wise and don't make page too long */
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+}
+.study-card-dark .card-body {
+  display: flex;
+  flex-direction: column;
+}
+.study-card-dark .card-body p,
+.study-card-dark .card-body .small {
+  /* allow the text block to take remaining space and clamp overflow */
+  flex: 1 1 auto;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 4; /* show max 4 lines */
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+}
+
+/* 5-column layout helper for wide screens (fallback to grid system on smaller viewports) */
+.col-5col {
+  width: 20%;
+  flex: 0 0 20%;
+  max-width: 20%;
+}
+
+@media (max-width: 1200px) {
+  /* use 3 columns on medium-large screens */
+  .col-5col {
+    width: 33.3333%;
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+}
+
+@media (max-width: 768px) {
+  .col-5col {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+/* translucent content panel behind the cards */
+.content-panel {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  box-shadow: 0 8px 30px rgba(2, 6, 23, 0.6);
+}
+
+/* Horizontal studies row */
+.studies-row {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.study-horizontal-card {
+  min-width: 320px; /* card width */
+  max-width: 340px;
+  flex: 0 0 auto;
+}
+
+/* Levels horizontal pills */
+.levels-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding: 6px 4px;
+}
+.level-pill {
+  background: rgba(16, 35, 61, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  min-width: 140px;
+  flex: 0 0 auto;
+}
+
+/* Small visual tweaks for horizontal rows on mobile */
+@media (max-width: 576px) {
+  .study-horizontal-card {
+    min-width: 260px;
+  }
+  .level-pill {
+    min-width: 120px;
+  }
+}
+
+/* Detail view: limit overall height and allow internal scrolling for long text */
+.premium-detail-card {
+  max-height: 80vh; /* ensure card never exceeds viewport too much */
+  overflow: hidden;
+}
+.premium-detail-card .detail-photo-side {
+  max-height: 80vh;
+  overflow: hidden;
+}
+.premium-detail-card .detail-content-side {
+  max-height: 80vh;
+  overflow: auto; /* scroll inside content side if description long */
+  padding-right: 12px; /* room for scrollbar */
+}
+.deskripsi-teks {
+  max-height: 40vh;
+  overflow: auto;
+}
+
+/* Small screens: relax card min-height so layout fits */
+@media (max-width: 767px) {
+  .study-card-dark {
+    min-height: unset;
+  }
+  .study-card-dark .card-body p,
+  .study-card-dark .card-body .small {
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+  }
+  .premium-detail-card {
+    max-height: unset;
+  }
+}
+
+/* Custom grid: 5 columns on large screens */
+@media (min-width: 992px) {
+  .col-5col {
+    flex: 0 0 20%;
+    max-width: 20%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .col-md-4 {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+  }
+}
+
+/* Compact grid adjustments for 3-column studies */
+.compact-studies-grid .compact-card {
+  border-radius: 10px;
+}
+.compact-card .card-img-top {
+  height: 140px;
+}
+.compact-title {
+  font-size: 1rem;
+}
+.compact-meta {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+.compact-desc {
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 991px) {
+  .compact-title {
+    font-size: 0.95rem;
+  }
+  .compact-desc {
+    font-size: 0.78rem;
+  }
+}
